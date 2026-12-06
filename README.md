@@ -114,14 +114,24 @@ My work sits at the intersection of **full-stack software engineering** and **se
 
 ---
 
-## GitHub Analytics
+## GitHub Activity & Repository Metrics
 
-> **Note:** Analytics cards below reflect public repository metrics on `github.com/ayush-cyber2007`.
+> Live contribution calendar and pinned repositories are rendered natively below by GitHub; repository badges below pull live metrics from public repositories.
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ayush-cyber2007&show_icons=true&count_private=true&include_all_commits=true&bg_color=101218&border_color=272B36&title_color=F5F5F7&text_color=A1A1AA&icon_color=8B9DFF&hide_border=false" alt="Ayush Agarwal GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayush-cyber2007&layout=compact&bg_color=101218&border_color=272B36&title_color=F5F5F7&text_color=A1A1AA&hide_border=false" alt="Top Languages" />
+
+[![GitHub Followers](https://img.shields.io/github/followers/ayush-cyber2007?label=Followers&style=flat-square&labelColor=08090D&color=8B9DFF)](https://github.com/ayush-cyber2007)
+[![HEART Stars](https://img.shields.io/github/stars/ayush-cyber2007/Heart-Project?label=HEART%20Stars&style=flat-square&labelColor=08090D&color=C6A96B)](https://github.com/ayush-cyber2007/Heart-Project)
+[![HEART Top Language](https://img.shields.io/github/languages/top/ayush-cyber2007/Heart-Project?style=flat-square&labelColor=08090D&color=8B9DFF)](https://github.com/ayush-cyber2007/Heart-Project)
+[![HEART Last Commit](https://img.shields.io/github/last-commit/ayush-cyber2007/Heart-Project?label=Latest%20Commit&style=flat-square&labelColor=08090D&color=C6A96B)](https://github.com/ayush-cyber2007/Heart-Project)
+
 </div>
+
+| Metric | Verified Status |
+| :--- | :--- |
+| **Public Showcase Repositories** | `ayush-cyber2007` (Profile) · `Heart-Project` (Full-Stack + 3D Canvas + Python/SQLite) |
+| **Private Production Codebases** | `alifer-academy` (Next.js 16 + Firebase + Cloudflare R2 + Cashfree + LiveKit) |
+| **Primary Stack Demonstrated** | TypeScript, JavaScript, Python, Next.js, React, Node.js, SQLite, Firebase |
 
 ---
 
