@@ -116,22 +116,19 @@ My work sits at the intersection of **full-stack software engineering** and **se
 
 ## GitHub Activity & Repository Metrics
 
-> Live contribution calendar and pinned repositories are rendered natively below by GitHub; repository badges below pull live metrics from public repositories.
-
 <div align="center">
+
+![Engineering Overview & Metrics](assets/profile-metrics.svg)
+
+<br />
 
 [![GitHub Followers](https://img.shields.io/github/followers/ayush-cyber2007?label=Followers&style=flat-square&labelColor=08090D&color=8B9DFF)](https://github.com/ayush-cyber2007)
 [![HEART Stars](https://img.shields.io/github/stars/ayush-cyber2007/Heart-Project?label=HEART%20Stars&style=flat-square&labelColor=08090D&color=C6A96B)](https://github.com/ayush-cyber2007/Heart-Project)
 [![HEART Top Language](https://img.shields.io/github/languages/top/ayush-cyber2007/Heart-Project?style=flat-square&labelColor=08090D&color=8B9DFF)](https://github.com/ayush-cyber2007/Heart-Project)
 [![HEART Last Commit](https://img.shields.io/github/last-commit/ayush-cyber2007/Heart-Project?label=Latest%20Commit&style=flat-square&labelColor=08090D&color=C6A96B)](https://github.com/ayush-cyber2007/Heart-Project)
+[![HEART CI](https://github.com/ayush-cyber2007/Heart-Project/actions/workflows/ci.yml/badge.svg)](https://github.com/ayush-cyber2007/Heart-Project/actions/workflows/ci.yml)
 
 </div>
-
-| Metric | Verified Status |
-| :--- | :--- |
-| **Public Showcase Repositories** | `ayush-cyber2007` (Profile) · `Heart-Project` (Full-Stack + 3D Canvas + Python/SQLite) |
-| **Private Production Codebases** | `alifer-academy` (Next.js 16 + Firebase + Cloudflare R2 + Cashfree + LiveKit) |
-| **Primary Stack Demonstrated** | TypeScript, JavaScript, Python, Next.js, React, Node.js, SQLite, Firebase |
 
 ---
 
