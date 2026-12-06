@@ -1,0 +1,65 @@
+<svg width="1280" height="520" viewBox="0 0 1280 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="pGlow1" cx="82%" cy="30%" r="48%">
+      <stop offset="0%" stop-color="#8B9DFF" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#C6A96B" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#08090D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B9DFF"/>
+      <stop offset="100%" stop-color="#C6A96B"/>
+    </linearGradient>
+    <pattern id="pGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#272B36" stroke-width="0.55" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="520" fill="#08090D"/>
+  <rect width="1280" height="520" fill="url(#pGrid)"/>
+  <rect width="1280" height="520" fill="url(#pGlow1)"/>
+
+  <rect x="28" y="28" width="1224" height="464" rx="20" fill="#101218" fill-opacity="0.78" stroke="#272B36" stroke-width="1.5"/>
+
+  <!-- Top Pill -->
+  <rect x="80" y="76" width="318" height="32" rx="16" fill="#141720" stroke="#272B36"/>
+  <circle cx="100" cy="92" r="4" fill="#8B9DFF"/>
+  <text x="114" y="97" fill="#A1A1AA" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.4">B.TECH CSE · CYBERSECURITY &amp; FORENSICS</text>
+
+  <text x="80" y="182" fill="#F5F5F7" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="68" font-weight="800" letter-spacing="-1.5">Ayush Agarwal</text>
+  <rect x="80" y="204" width="128" height="3" rx="1.5" fill="url(#pLine)"/>
+
+  <text x="80" y="256" fill="#F5F5F7" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="500">Computer Science Engineering Student · Software &amp; Security Builder</text>
+  <text x="80" y="296" fill="#A1A1AA" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17">Designing full-stack web architectures, security-conscious systems, and practical digital products.</text>
+
+  <!-- Focus Tags -->
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600">
+    <rect x="80" y="346" width="174" height="38" rx="9" fill="#141720" stroke="#272B36"/>
+    <text x="167" y="370" text-anchor="middle" fill="#8B9DFF">Software Engineering</text>
+
+    <rect x="266" y="346" width="178" height="38" rx="9" fill="#141720" stroke="#272B36"/>
+    <text x="355" y="370" text-anchor="middle" fill="#F5F5F7">Full-Stack Web</text>
+
+    <rect x="456" y="346" width="160" height="38" rx="9" fill="#141720" stroke="#272B36"/>
+    <text x="536" y="370" text-anchor="middle" fill="#C6A96B">Cybersecurity</text>
+
+    <rect x="628" y="346" width="166" height="38" rx="9" fill="#141720" stroke="#272B36"/>
+    <text x="711" y="370" text-anchor="middle" fill="#F5F5F7">Digital Forensics</text>
+  </g>
+
+  <text x="80" y="446" fill="#A1A1AA" font-family="monospace" font-size="13.5">github.com/ayush-cyber2007 · Seeking Software Engineering &amp; Cybersecurity Internships</text>
+
+  <!-- Right Geometric Shield / Terminal Panel -->
+  <g transform="translate(886, 86)">
+    <rect x="0" y="0" width="314" height="348" rx="18" fill="#141720" stroke="#272B36" stroke-width="1.5"/>
+    <circle cx="157" cy="140" r="96" fill="none" stroke="#272B36" stroke-dasharray="4 6"/>
+    <circle cx="157" cy="140" r="66" fill="none" stroke="#8B9DFF" stroke-opacity="0.3"/>
+    <!-- Minimalist Hexagon / Shield -->
+    <polygon points="157,72 214,104 214,166 157,208 100,166 100,104" fill="#8B9DFF" fill-opacity="0.10" stroke="#8B9DFF" stroke-width="1.8"/>
+    <polygon points="157,96 194,116 194,154 157,182 120,154 120,116" fill="#C6A96B" fill-opacity="0.10" stroke="#C6A96B" stroke-width="1.2"/>
+    <circle cx="157" cy="138" r="6" fill="#F5F5F7"/>
+
+    <rect x="28" y="254" width="258" height="62" rx="10" fill="#08090D" stroke="#272B36"/>
+    <text x="44" y="279" fill="#8B9DFF" font-family="monospace" font-size="12">$ profile --focus security,fullstack</text>
+    <text x="44" y="301" fill="#A1A1AA" font-family="monospace" font-size="12">status: building &amp; learning</text>
+  </g>
+</svg>
