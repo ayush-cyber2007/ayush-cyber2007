@@ -70,13 +70,17 @@ My work focuses on building **high-performance full-stack applications**, **auto
 
 ---
 
-## Featured Public Repositories
+## Featured Projects
 
 ### 1. U.L.T.R.O.N. — Next-Gen Autonomous Windows OS Intelligence
 
 <div align="center">
   <a href="https://github.com/ayush-cyber2007/ULTRON-AI-OS-Agent">
     <img src="https://raw.githubusercontent.com/ayush-cyber2007/ULTRON-AI-OS-Agent/main/assets/banner.png" alt="U.L.T.R.O.N. Banner" width="100%" />
+  </a>
+  <br /><br />
+  <a href="https://github.com/ayush-cyber2007/ULTRON-AI-OS-Agent">
+    <img src="https://raw.githubusercontent.com/ayush-cyber2007/ULTRON-AI-OS-Agent/main/assets/hud_showcase.png" alt="U.L.T.R.O.N. Crimson Tactical HUD" width="92%" />
   </a>
 </div>
 
@@ -131,10 +135,23 @@ My work focuses on building **high-performance full-stack applications**, **auto
 
 ### 3. J.A.R.V.I.S. — Autonomous Voice-Driven Windows OS Agent (v1)
 
-**J.A.R.V.I.S.** is the foundational autonomous Windows voice assistant featuring a **Cyan Arc Reactor HUD**, multi-provider AI brain routing (**Gemini, OpenAI, Groq, and local Ollama**), screen OCR/vision, global push-to-talk hotkeys, and local SQLite memory—laying the architectural groundwork for U.L.T.R.O.N.
+<div align="center">
+  <a href="https://github.com/ayush-cyber2007/JARVIS-AI-OS-Agent">
+    <img src="https://raw.githubusercontent.com/ayush-cyber2007/JARVIS-AI-OS-Agent/main/assets/banner.png" alt="J.A.R.V.I.S. Banner" width="100%" />
+  </a>
+  <br /><br />
+  <a href="https://github.com/ayush-cyber2007/JARVIS-AI-OS-Agent">
+    <img src="https://raw.githubusercontent.com/ayush-cyber2007/JARVIS-AI-OS-Agent/main/assets/hud_showcase.png" alt="J.A.R.V.I.S. Cyan Arc Reactor HUD" width="92%" />
+  </a>
+</div>
 
-- **Multi-Provider Brain:** Seamless fallback across cloud LLMs and local Ollama models.
-- **Modular Tool Registry:** Clean tool schema registration for file management, app launching, web search, and system diagnostics.
+<br />
+
+**J.A.R.V.I.S.** (*Just A Rather Very Intelligent System*) is the foundational autonomous Windows voice assistant featuring a **Cyan Arc Reactor HUD**, multi-provider AI brain routing (**Gemini, OpenAI, Groq, and local Ollama**), screen OCR/vision, global push-to-talk hotkeys, and local SQLite memory—laying the architectural groundwork for U.L.T.R.O.N.
+
+- **Cyan Arc Reactor HUD & Floating Orb:** Real-time audio-reactive PySide6 desktop interface with system tray controls and live command logging.
+- **Multi-Provider Brain:** Seamless routing and fallback across cloud LLMs (Gemini, OpenAI, Groq) and local Ollama models.
+- **Modular Tool Registry:** Clean tool schema registration for file management, app launching, web search, media playback, and system diagnostics.
 - **Persistent Context:** SQLite-backed conversation history and remembered user preferences.
 
 <p>
@@ -143,6 +160,29 @@ My work focuses on building **high-performance full-stack applications**, **auto
 
 [![View Repository](https://img.shields.io/badge/Repository-JARVIS--AI--OS--Agent-00E5FF?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=08090D)](https://github.com/ayush-cyber2007/JARVIS-AI-OS-Agent)
 [![JARVIS Stars](https://img.shields.io/github/stars/ayush-cyber2007/JARVIS-AI-OS-Agent?style=for-the-badge&color=8B9DFF&labelColor=08090D)](https://github.com/ayush-cyber2007/JARVIS-AI-OS-Agent/stargazers)
+
+---
+
+### 4. Alifer Academy — Production Mathematics EdTech Platform &nbsp;<sub><code>Private Repository</code></sub>
+
+<div align="center">
+  <img src="assets/alifer-banner.svg" alt="Alifer Academy Banner" width="100%" />
+</div>
+
+<br />
+
+**Alifer Academy** is a full-stack, security-hardened **Mathematics EdTech SaaS platform** built for real-world students and educators—engineered with strict server-side access control, encrypted/signed media delivery, live interactive classes, and AI-powered doubt resolution. *(Source repository and direct deployment links are intentionally kept private.)*
+
+- **Hardened Authentication & RBAC:** Role-based access control separating students, instructors, and admins, paired with branded email OTP verification and server-side session enforcement.
+- **Protected Media Delivery:** Presigned **Cloudflare R2** URLs ensuring paid course videos and study materials cannot be hotlinked or accessed without authorization.
+- **Live Classes & Payments:** Integrated **LiveKit SFU** real-time streaming and **Cashfree** server-verified payment workflows.
+- **AI Doubt Assistant:** Context-aware **Gemini AI** study assistant to help students resolve mathematics doubts interactively.
+
+<p>
+  <strong>Stack:</strong> <code>Next.js 16 (App Router)</code> · <code>React 19</code> · <code>TypeScript</code> · <code>Firebase Auth &amp; Firestore</code> · <code>Cloudflare R2</code> · <code>LiveKit SFU</code> · <code>Gemini AI</code>
+</p>
+
+![Private Project](https://img.shields.io/badge/Visibility-Private_Production_Platform-C6A96B?style=for-the-badge&labelColor=08090D)
 
 ---
 
@@ -155,11 +195,6 @@ Beyond my public open-source repositories, I also architect private production p
     <th align="left" width="28%">System / Project</th>
     <th align="left" width="20%">Domain</th>
     <th align="left" width="52%">Key Engineering Highlights</th>
-  </tr>
-  <tr>
-    <td><strong>Private EdTech SaaS Platform</strong><br /><sub><code>Private Production</code></sub></td>
-    <td>EdTech &amp; Cloud Security</td>
-    <td>RBAC authentication, branded email OTP, presigned Cloudflare R2 media protection, LiveKit streaming, payment verification, and AI doubt assistant.</td>
   </tr>
   <tr>
     <td><strong>SmartStockAI</strong></td>
